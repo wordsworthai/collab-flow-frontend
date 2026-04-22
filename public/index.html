@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collab Flow – Dev Preview</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      This is a generic development preview page.
+      The Collab Flow widget injects itself into the host page via Shadow DOM.
+
+      In production, the widget script is embedded into the target Shopify storefront
+      and initialised either:
+        - via a PIN from the URL query string (internal users), or
+        - via a postMessage event from a parent window (marketer-facing flow).
+
+      To test locally:
+        1. Copy this file and add your page content (Shopify sections, etc.)
+        2. Set REACT_APP_API_URL in .env to point at your backend
+        3. Run `npm start` — the widget will be injected automatically by webpack-dev-server
+    -->
+
+    <main id="MainContent" role="main">
+      <div id="shopify-section-example" style="padding: 40px; text-align: center;">
+        <h1>Example Page Section</h1>
+        <p>Replace this with your actual page content to test the widget.</p>
+      </div>
+    </main>
+  </body>
+</html>

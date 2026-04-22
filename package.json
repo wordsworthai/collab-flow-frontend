@@ -1,0 +1,68 @@
+{
+  "name": "collab-flow-project",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@radix-ui/react-switch": "^1.1.3",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@types/jest": "^27.5.2",
+    "axios": "^1.7.2",
+    "copy-webpack-plugin": "^12.0.2",
+    "dotenv": "^16.4.5",
+    "jquery": "^3.7.1",
+    "mini-css-extract-plugin": "^2.9.1",
+    "react": "^18.3.1",
+    "react-device-detect": "^2.2.3",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.4.0",
+    "react-loader-spinner": "^6.1.6",
+    "react-scripts": "5.0.1",
+    "sass": "^1.77.8",
+    "uuid": "^11.0.3",
+    "web-vitals": "^2.1.4",
+    "zustand": "^4.5.4"
+  },
+  "scripts": {
+    "start": "webpack serve --open",
+    "build": "webpack --mode=production --node-env=production",
+    "build:prod": "webpack --mode=production --node-env=production",
+    "build:chrome": "webpack --config webpack.config.js --env chrome",
+    "build-sidepanel-true": "cross-env REACT_APP_SIDEPANEL=true npm run build:webpack",
+    "build-sidepanel-false": "cross-env REACT_APP_SIDEPANEL=false npm run build:webpack",
+    "build:webpack": "webpack --config webpack.config.js",
+    "serve": "webpack serve",
+    "build:dev": "webpack --mode=development",
+    "watch": "webpack --watch"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.269",
+    "@types/css-modules": "^1.0.5",
+    "@types/jquery": "^3.5.30",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/uuid": "^10.0.0",
+    "@webpack-cli/generators": "^3.0.7",
+    "cross-env": "^7.0.3",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "raw-loader": "^4.0.2",
+    "sass-loader": "^15.0.0",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.5.1",
+    "typescript": "^4.9.5",
+    "url-loader": "^4.1.1",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.0"
+  },
+  "description": "My webpack project"
+}

@@ -1,0 +1,117 @@
+.bottom-toolbar {
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+
+  #comment-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  .review-changes-button,
+  #cro-audit-button,
+  #bottom-toolbar-hide-button {
+    background-color: #555;
+    border: none;
+    color: #fff;
+    padding: 5px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+  }
+
+  #bottom-toolbar-hide-button {
+    background-color: #888;
+  }
+}
+
+.bottom-toolbar .wwai-logo {
+  display: flex;
+}
+.bottom-toolbar .sync-logo {
+  margin: 0px 12px;
+  font-size: 16px;
+  background: #444;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.filter-container {
+  position: relative;
+}
+
+.filter-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.filter-options {
+  position: absolute;
+  bottom: 40px;
+  right: -20px;
+  background-color: black;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  padding: 6px;
+  width: max-content;
+}
+
+.filter-options ul {
+  list-style-type: none;
+  margin: 0;
+  font-size: 12px;
+  padding: 0px;
+}
+
+.filter-options li {
+  padding: 5px 10px;
+  cursor: pointer;
+  color: white; /* Default color */
+  background-color: transparent;
+  margin: 5px 0;
+  display: flex;
+  align-items: center;
+}
+
+.filter-options li .name {
+  margin-left: 5px;
+}
+.filter-options li:hover {
+  background-color: #3c81f633;
+}
+
+.filter-options li.selected-filter {
+  background-color: #3c81f633;
+}
+
+.user-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.divider {
+  height: 50px;
+  position: relative;
+  width: 1px;
+  background: white;
+  margin: 0px 12px;
+  margin-bottom: 5px;
+}
+
+#editor-toolbar .tool-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}

@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "allowSyntheticDefaultImports": true,
+    "noImplicitAny": true,
+    "module": "es6",
+    "target": "es6",
+    "allowJs": true,
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "types": ["chrome", "jquery"],
+    "typeRoots": ["./node_modules/@types", "./types"]
+  },
+  "files": ["src/index.tsx"],
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

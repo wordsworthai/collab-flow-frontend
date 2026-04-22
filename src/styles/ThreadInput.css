@@ -1,0 +1,138 @@
+.thread-input-container {
+  padding: 5px;
+  background: transparent;
+  display: flex;
+  gap: 5px;
+  justify-content: flex-start;  /* Changed from space-around */
+  width: 100%;  /* Added to ensure container takes full width */
+}
+
+.thread-input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #3c81f61a;
+  flex-grow: 1;
+  border-radius: 4px;
+  padding: 5px;
+  min-width: 0;  /* Added to allow flex-grow to work properly */
+  width: auto;   /* Changed from fixed width */
+}
+
+.comment-textarea {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px;
+  box-sizing: border-box;
+  resize: none;
+  border: none;
+  background-color: transparent;
+}
+.comment-textarea:focus {
+  outline: none;
+  border: none;
+}
+
+.thread-media-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.bottom-tool-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bottom-tool-bar .thread-media-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.comment-toolbar-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.save-comment-button {
+  border: none;
+  border-radius: 4px;
+  color: #585858;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.save-comment-button.active {
+  color: #fff;
+}
+
+.save-comment-button:disabled {
+  cursor: not-allowed;
+}
+
+.tooltip {
+  display: none;
+}
+
+.marketer-toggle-container {
+  display: flex;
+  align-items: center;
+  padding-left: 8px;
+}
+
+.marketer-toggle-label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.marketer-toggle-text {
+  margin-right: 6px;
+  font-size: 12px;
+  color: white;
+}
+
+.marketer-toggle-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.marketer-toggle-slider {
+  position: relative;
+  display: inline-block;
+  width: 31px;  /* Reduced from 44px */
+  height: 17px; /* Reduced from 24px */
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: .4s;
+}
+
+.marketer-toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;  /* Reduced from 20px */
+  width: 14px;   /* Reduced from 20px */
+  left: 2px;
+  bottom: 1.5px;
+  background-color: white;
+  border-radius: 50%;
+  transition: .4s;
+}
+
+.marketer-toggle-input:checked + .marketer-toggle-slider:before {
+  transform: translateX(14px); /* Reduced from 20px */
+}
+.marketer-toggle-input:checked + .marketer-toggle-slider {
+  background-color: #2196F3;
+}
+
+.marketer-toggle-input:focus + .marketer-toggle-slider {
+  box-shadow: 0 0 1px #2196F3;
+}

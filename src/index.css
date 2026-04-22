@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+@import "./styles/Header.css";
+@import "./styles/TextThread.css";
+@import "./styles/UserIcon.css";
+@import "./styles/RemoveButton.css";
+@import "./styles/BottomToolbar.css";
+@import "./styles/index.css";
+@import "./styles/normalize.css";
+@import "./styles/PinModal.css";

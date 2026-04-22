@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collab Flow – Dev Preview</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Webpack dev server entry point.
+      The Collab Flow widget (src/index.tsx) injects itself into this page via Shadow DOM.
+
+      Replace the section below with real page content to test comment positioning,
+      section mapping, and the full widget flow.
+    -->
+
+    <main id="MainContent" role="main">
+      <div id="shopify-section-example-hero" style="padding: 60px 40px; background: #f5f5f5;">
+        <h1>Hero Section</h1>
+        <p>Example Shopify section — widget will anchor comments to this element.</p>
+      </div>
+
+      <div id="shopify-section-example-body" style="padding: 60px 40px;">
+        <h2>Body Section</h2>
+        <p>Add more <code>id="shopify-section-*"</code> elements to test multi-section comment positioning.</p>
+      </div>
+    </main>
+  </body>
+</html>

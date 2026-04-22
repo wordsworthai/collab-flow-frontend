@@ -1,0 +1,59 @@
+html,
+body {
+  width: 100%;
+  /* height: 100; */
+  margin: 0;
+  padding: 0;
+}
+.app-container {
+  padding: 20px;
+  background-color: #ffefde;
+}
+
+.login-container,
+.logged-in-container {
+  text-align: center;
+}
+
+.login-heading {
+  color: #333;
+}
+
+.loading-message {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #555;
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.pin-input {
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 0 5px;
+}
+
+.login-button,
+.logout-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #9261b4;
+  color: white;
+}
+
+.login-button:hover,
+.logout-button:hover {
+  background-color: #7a48a1;
+}

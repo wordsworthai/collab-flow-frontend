@@ -1,0 +1,184 @@
+/* Comments Panel */
+.comments-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  background: #150024;
+  color: #fff;
+  padding: 10px 0px;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.3);
+  transition: width 0.2s ease;
+  display: block;
+  width: 300px;
+  z-index: 2147483649;
+}
+.comments-panel .comments-content::-webkit-scrollbar {
+  display: none; /* Hide scrollbar in Chrome, Safari, and Edge */
+}
+.comments-panel.collapsed {
+  padding: 0px; /* Width when collapsed */
+  width: 0px;
+}
+
+.comments-panel .comments-content {
+  height: 70% !important;
+  margin: 0px 10px;
+  overflow-y: auto
+}
+/* Button when panel is collapsed, positioned outside */
+.collapse-button-outside {
+  position: fixed;
+  top: 10px;
+  right: 10px; /* Positioned outside the collapsed panel */
+  background-color: #150024;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  transition: transform 0.3s ease;
+  z-index: 1000; /* Ensure the button stays above other elements */
+}
+
+/* Button when panel is expanded, positioned inside */
+.collapse-button-inside {
+  position: relative;
+  top: -5px;
+  background-color: #150024;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  transition: transform 0.3s ease;
+  z-index: 1000;
+  margin-left: auto;
+}
+
+/* Optional hover effect */
+.collapse-button-outside:hover,
+.collapse-button-inside:hover {
+  background-color: #3f003f; /* Darker on hover */
+}
+
+/* Ensure these styles are scoped inside CommentPanel */
+.comments-panel .comment-view {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem; /* Space between comments */
+}
+
+.comments-panel .comment-box {
+  padding: 0px;
+  width: auto;
+}
+
+.comments-panel .comment-content {
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+  border-radius: 8px;
+  border: 0.5px solid #342b3b;
+}
+
+/* Optional: Styling for the text threads */
+.comments-panel .thread-view .text-thread {
+  padding: 6px 5px 5px 5px;
+  margin-bottom: 0px;
+  background-color: #000;
+}
+
+.comments-panel .comment-content .toggle-button {
+  width: fit-content;
+  background: transparent;
+  color: white;
+  font-size: 12px;
+  margin: 5px 0px;
+  position: relative;
+  left: calc(100% - 100px);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+/* Tabs Styling */
+.comments-panel .comments-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+  background: #ffffff1a;
+  padding: 1%;
+}
+
+.comments-panel .comments-tabs button {
+  background: none;
+  border: none;
+  color: #fff;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  margin: 0 5px;
+}
+.comments-panel .comments-tabs button {
+    margin: 4px; 
+    min-width: 50px; 
+}
+.comments-panel .comments-tabs button.active-tab {
+  color: #fff;
+  font-weight: 600;
+  background: #ffffff33;
+  margin: 2px;
+  border-radius: 8px;
+}
+
+.comments-panel .comments-tabs button:hover {
+  color: #fff;
+  background: #ffffff33;
+  border-radius: 8px;
+  margin: 2px;
+}
+.comments-panel .thread-view-divider {
+  background: #342b3b;
+  height: 0.5px;
+  width: 90%;
+  margin: auto;
+}
+
+.comments-panel .thread-view {
+  .text-thread {
+    .thread {
+      .content-container {
+        .content-details {
+          padding: 0px;
+          background-color: #000;
+          .thread-details {
+            padding: 0px 5px;
+          }
+        }
+      }
+    }
+  }
+}
+/* Add this style for making the comment box sticky at the bottom */
+.comments-panel .panel-comment-box-container {
+  position: sticky;
+  bottom: 0; /* Stick to the bottom of the panel */
+  background-color: #150024;
+
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .comments-panel {
+    width: 85%;
+  }
+}

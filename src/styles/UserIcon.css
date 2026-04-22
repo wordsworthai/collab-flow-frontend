@@ -1,0 +1,21 @@
+.user-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.user-icon.default {
+  background-color: yellow;
+  color: black;
+}
+
+.user-icon.custom {
+  background-color: purple;
+  color: white;
+}
